@@ -23,11 +23,12 @@
 
 ---
 
-<details>
+<details open>
   <summary><b>GitHub Stats ⚡</b></summary>
   <br />
   <p align="left">
-    <img src="https://github-readme-stats.vercel.app/api?username=gervaissano&show_icons=true&theme=github_dark&hide_border=true" alt="Sano Gervais GitHub Stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gervaissano&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+    <img src="./profile-stats/stats.svg" alt="Sano Gervais GitHub Stats" />
+    <img src="./profile-stats/top-langs.svg" alt="Top Languages" />
   </p>
 </details>
+
