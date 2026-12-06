@@ -1,0 +1,37 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs once a day at midnight
+  workflow_dispatch: # Lets you run it manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Stats Card
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=gervaissano&show_icons=true&theme=github_dark&hide_border=true
+          path: profile-stats/stats.svg
+
+      - name: Generate Top Languages Card
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=gervaissano&layout=compact&theme=github_dark&hide_border=true
+          path: profile-stats/top-langs.svg
+
+      - name: Commit SVG files
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add profile-stats/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update GitHub stats cards" && git push)
