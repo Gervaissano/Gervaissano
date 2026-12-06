@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-gervaissano.github.io-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://gervaissano.github.io/SANO-GERVAIS-PORTFOLIO/)
 [![Location](https://img.shields.io/badge/Location-Kigali%2C%20Rwanda-2ea44f?style=flat)](#)
 [![Email](https://img.shields.io/badge/Email-sanogervais%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sanogervais@gmail.com)
-[![Certification](https://img.shields.io/badge/Certified-ICDL%20%7C%20Cybersecurity-6f42c1?style=flat)](#)
+[![Certification](https://img.shields.io/badge/Certified-ICDL%20%7C%20Cybersecurity-6f42c1?style=flat)](https://certificates.skillsbox.com/dpc/b5919e3d-f75c-49f3-a174-d4b3f0458de6/d0b830f09c/ipcaf)
 
 ---
 
